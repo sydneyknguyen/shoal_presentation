@@ -901,6 +901,9 @@ layout();scrollTo(0,stop(i0));lastY=stop(i0);act(i0);
 .bx{transition:opacity .55s cubic-bezier(.22,.8,.24,1),translate .6s cubic-bezier(.22,.8,.24,1)!important}
 @media (prefers-reduced-motion:reduce){.bx{transition:opacity .2s!important}.bh{translate:none}}
 @media print{.bh{opacity:1!important;translate:none}}
+.slide>.hmwov{position:absolute!important;left:50%;top:50%;translate:-50% -50%;scale:var(--sc,1)}
+.slide.card>.hmwov{border-radius:48px;overflow:hidden}
+.slide>.hmwov.bh{translate:-50% -50%}
 </style>
 <script>
 (()=>{
@@ -932,7 +935,7 @@ addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const t=
  if(bw&&ss[i-1]){const p=S.get(ss[i-1]);if(p)set(ss[i-1],p.steps.length);pend=ss[i-1]}
 },true);
 // scrolling by hand (not by keys or buttons) shows everything, so nothing stays hidden
-function onScroll(){const s=cur();if(s===last)return;last=s;if(Date.now()-navT>1500)S.forEach((o,k)=>set(k,o.steps.length))}
+function onScroll(){const s=cur();if(s===last)return;last=s;if(Date.now()-navT>1500)S.forEach((o,k)=>set(k,k.dataset.name==='Problem'?0:o.steps.length))}
 let q=0;addEventListener('scroll',()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;onScroll()})}},{passive:true});
 last=cur();
 })();
