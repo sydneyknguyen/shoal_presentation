@@ -907,6 +907,9 @@ const B={
  'P-Story':st=>kids(st,'.sbm').map(x=>[x]),
  'Idea':st=>kids(st,'.idm').map(x=>[x]),
  'Halves':st=>[[st.querySelector(':scope > .hj')],[st.querySelector(':scope > .ha'),st.querySelector(':scope > .hp')]],
+ 'Stories':st=>kids(st,'.sty').map(x=>[x]),
+ 'Matrix':st=>[[st.querySelector(':scope > .mxr')]],
+ 'V1':st=>[[st.querySelector(':scope > .hj')],[st.querySelector(':scope > .ha')],[st.querySelector(':scope > .v1b')]],
  'ReflectM':st=>{const r=st.children;return [[r[1],r[3]]]}
 };
 const ss=[...document.querySelectorAll('#deck .slide')],S=new Map();
@@ -917,14 +920,23 @@ const CB={'Idea':(st,n)=>{st.querySelectorAll('.ids').forEach((p,i)=>p.classList
 function cur(){const c=innerHeight/2;let best=null,bd=1e9;for(const s of ss){const r=s.getBoundingClientRect();const d=Math.abs(r.top+r.height/2-c);if(d<bd){bd=d;best=s}}return best}
 let navT=0,last=null,pend=null;
 const NEXT=['ArrowDown','ArrowRight','PageDown',' ','Enter'],PREV=['ArrowUp','ArrowLeft','PageUp'];
-addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const t=e.target;if(t&&t.closest&&t.closest('input,textarea,[contenteditable]'))return;
- const fw=NEXT.includes(e.key),bw=PREV.includes(e.key);if(!fw&&!bw)return;
+function step(d){const fw=d>0,bw=d<0;
  const s=(Date.now()-navT<1200&&pend)?pend:cur(),o=S.get(s),i=ss.indexOf(s);navT=Date.now();pend=s;
- if(o&&fw&&o.n<o.steps.length){set(s,o.n+1);e.preventDefault();e.stopImmediatePropagation();return}
- if(o&&bw&&o.n>0){set(s,o.n-1);e.preventDefault();e.stopImmediatePropagation();return}
+ if(o&&fw&&o.n<o.steps.length){set(s,o.n+1);return true}
+ if(o&&bw&&o.n>0){set(s,o.n-1);return true}
  if(fw&&ss[i+1]){set(ss[i+1],0);pend=ss[i+1]}
  if(bw&&ss[i-1]){const p=S.get(ss[i-1]);if(p)set(ss[i-1],p.steps.length);pend=ss[i-1]}
+ return false}
+window.__shoalStep=step;let pass=false;
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const t=e.target;if(t&&t.closest&&t.closest('input,textarea,[contenteditable]'))return;
+ const fw=NEXT.includes(e.key),bw=PREV.includes(e.key);if(!fw&&!bw)return;
+ if(pass){pass=false;return}
+ if(step(fw?1:-1)){e.preventDefault();e.stopImmediatePropagation()}
 },true);
+// a click on the slide works like a clicker: next build, then next slide
+document.addEventListener('click',e=>{if(e.defaultPrevented||e.button!==0)return;const t=e.target;if(!t.closest||!t.closest('#deck')||t.closest('a,button,input,textarea,select,video,[contenteditable],#navb,#stg,.cc-hl'))return;
+ if(getSelection&&String(getSelection()).length)return;
+ if(!step(1)){pass=true;dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowDown',bubbles:true,cancelable:true}));pass=false}});
 // scrolling by hand (not by keys or buttons) shows everything, so nothing stays hidden
 function onScroll(){const s=cur();if(s===last)return;last=s;if(Date.now()-navT>1500)S.forEach((o,k)=>set(k,(k.dataset.name==='Problem'||k.dataset.name==='P-Story'||k.dataset.name==='Idea')?0:o.steps.length))}
 let q=0;addEventListener('scroll',()=>{if(!q){q=1;requestAnimationFrame(()=>{q=0;onScroll()})}},{passive:true});
