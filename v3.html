@@ -876,10 +876,8 @@ layout();scrollTo(0,stop(i0));lastY=stop(i0);act(i0);
 <div id="bar"></div>
 <div id="hint">Scroll like a page &middot; arrow keys or a clicker jump slide by slide &middot; F for <button id="fs" type="button">full screen</button><button id="gal" type="button" hidden></button></div><div id="pill" aria-live="polite"><span id="rp"></span><b id="rn">1</b><span id="rt">/ 20</span></div>
 <style id="buildcss">
-.bh{opacity:0!important;translate:0 26px;pointer-events:none}
-.bx{transition:opacity .55s cubic-bezier(.22,.8,.24,1),translate .6s cubic-bezier(.22,.8,.24,1)!important}
-@media (prefers-reduced-motion:reduce){.bx{transition:opacity .2s!important}.bh{translate:none}}
-@media print{.bh{opacity:1!important;translate:none}}
+.bh{opacity:0!important;pointer-events:none}
+@media print{.bh{opacity:1!important}}
 .slide>.hmwov{position:absolute!important;left:50%;top:50%;translate:-50% -50%;scale:var(--sc,1)}
 .slide.card>.hmwov{border-radius:48px;overflow:hidden}
 .slide>.hmwov.bh{translate:-50% -50%}
@@ -907,7 +905,9 @@ const B={
 const ss=[...document.querySelectorAll('#deck .slide')],S=new Map();
 ss.forEach(s=>{const f=B[s.dataset.name],v=[...s.querySelectorAll('.vq')];if(!f&&!v.length)return;try{const st=s.firstElementChild;const steps=(f?f(st):[]).map(g=>g.filter(Boolean)).filter(g=>g.length);v.forEach(x=>steps.push([x]));
  steps.flat().forEach(e=>e.classList.add('bx'));S.set(s,{steps,n:steps.length})}catch(e){console.warn('build',s.dataset.name,e)}});
-function set(s,n){const o=S.get(s);if(!o)return;o.n=Math.max(0,Math.min(n,o.steps.length));o.steps.forEach((g,i)=>g.forEach(e=>e.classList.toggle('bh',i>=o.n)));const cb=CB[s.dataset.name];if(cb)cb(s.firstElementChild,o.n)}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function fadeIn(e,k){e.classList.remove('bh');if(!e.animate)return;const up=!e.classList.contains('hmwov')&&!calm;e.animate(up?[{opacity:0,translate:'0 28px'},{opacity:1,translate:'0 0'}]:[{opacity:0},{opacity:1}],{duration:calm?200:750,delay:k*90,easing:'cubic-bezier(.22,.8,.24,1)',fill:'backwards',composite:'replace'})}
+function set(s,n){const o=S.get(s);if(!o)return;const was=o.n;o.n=Math.max(0,Math.min(n,o.steps.length));o.steps.forEach((g,i)=>{const show=i<o.n;g.forEach((e,k)=>{if(show&&e.classList.contains('bh')){if(i>=was&&o.n===was+1)fadeIn(e,k);else e.classList.remove('bh')}else if(!show)e.classList.add('bh')})});const cb=CB[s.dataset.name];if(cb)cb(s.firstElementChild,o.n)}
 const CB={'Idea':(st,n)=>{st.querySelectorAll('.ids').forEach((p,i)=>p.classList.toggle('cur',i===n));st.querySelectorAll('.idt').forEach((p,i)=>p.classList.toggle('cur',i===n))},'P-Story':(st,n)=>{const t=st.querySelector('.sbtrack');if(!t)return;t.style.setProperty('--i',n);st.querySelectorAll('.sbp2').forEach((p,i)=>p.classList.toggle('cur',i===n));st.querySelectorAll('.sbdots i').forEach((d,i)=>d.classList.toggle('cur',i===n))}};
 function cur(){const c=innerHeight/2;let best=null,bd=1e9;for(const s of ss){const r=s.getBoundingClientRect();const d=Math.abs(r.top+r.height/2-c);if(d<bd){bd=d;best=s}}return best}
 let navT=0,last=null,pend=null;
