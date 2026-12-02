@@ -251,7 +251,7 @@ section[data-name="JourneyAB"] .st.dk .crd{background:rgba(255,255,255,.08)!impo
 section[data-name="JourneyAB"] .st.dk .crd[style*="#E2725B"]{box-shadow:inset 0 0 0 2.5px #F08A74!important;background:rgba(240,138,116,.1)!important}
 section[data-name="JourneyAB"] .st.dk span.pop{box-shadow:0 0 0 6px rgba(13,36,80,.9)!important}
 </style><style id="nowidow">#deck h1,#deck h2,#deck h3,#deck .fr{text-wrap:balance}#deck p,#deck li,#deck div,#deck span,#deck blockquote{text-wrap:pretty}</style></head><body>
-<title>Shoal Full Scroll</title>
+<title>shoal-full-scroll</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..600,0..100,0..1&amp;family=Figtree:wght@300..800&amp;display=swap" rel="stylesheet">
@@ -1828,6 +1828,7 @@ html,body{height:100%;overflow:hidden!important}
 .slide[data-name="Stories"] .mwrap{animation:none!important;opacity:1!important;translate:none!important}
 .slide[data-name="Stories"].on .msc{transition:left 1s cubic-bezier(.22,.8,.24,1) .1s,width 1s cubic-bezier(.22,.8,.24,1) .1s,top 1s cubic-bezier(.22,.8,.24,1) .1s,height 1s cubic-bezier(.22,.8,.24,1) .1s,opacity .5s ease,scale .6s ease,filter .7s,box-shadow .6s!important}
 .slide[data-name="Stories"]:not(.on) .msc{transition:none!important}
+.slide[data-name="Stories"]:not(.on) .msc[data-k="s1"]{filter:grayscale(.85) brightness(1.4);opacity:.3;scale:.96}
 .slide[data-name="Stories"].on .mst,.slide[data-name="Stories"].on .mdk{transition:opacity .6s!important}
 .slide[data-name="Stories"].on .mled{transition:opacity .6s,translate .7s cubic-bezier(.22,.8,.24,1)!important}
 #navb{display:flex!important;flex-direction:row!important;gap:8px!important;right:18px!important;bottom:18px!important}
@@ -1876,11 +1877,11 @@ html,body{height:100%;overflow:hidden!important}
   window.__hgo=function(i,now){i=Math.max(0,Math.min(S.length-1,i|0));
     // What we learned -> Moments behind them: no slide, the three matching cards stay put and open up
     var from=window.__hi,pair=!now&&Math.abs(i-from)===1&&S[from]&&S[i]&&((S[from].dataset.name==='Insights'&&S[i].dataset.name==='Stories')||(S[from].dataset.name==='Stories'&&S[i].dataset.name==='Insights'));
-    if(pair){var A=S[from],B=S[i];A.classList.add('xf');B.classList.add('xf');B.style.zIndex=3;B.style.opacity=0;void B.offsetWidth;
+    if(pair){var A=S[from],B=S[i];A.classList.add('xf');B.classList.add('xf');A.style.opacity=1;A.style.zIndex=2;B.style.zIndex=3;B.style.opacity=0;void B.offsetWidth;
       window.__hi=i;root.style.setProperty('--cur',i);S.forEach(function(x,j){x.classList.toggle('cur',j===i)});S.forEach(function(s){s.style.setProperty('--cur',i)});
       requestAnimationFrame(function(){B.style.opacity=1});
       setTimeout(function(){if(window.__act)window.__act(i)},420);
-      setTimeout(function(){[A,B].forEach(function(x){x.classList.add('jump');x.classList.remove('xf');x.style.opacity='';x.style.zIndex=''});requestAnimationFrame(function(){requestAnimationFrame(function(){A.classList.remove('jump');B.classList.remove('jump')})})},600);
+      setTimeout(function(){[A,B].forEach(function(x){x.classList.add('jump');x.classList.remove('xf');x.style.opacity='';x.style.zIndex=''});requestAnimationFrame(function(){requestAnimationFrame(function(){A.classList.remove('jump');B.classList.remove('jump')})})},680);
       try{history.replaceState(null,'',(window.__spk?'#speaker':'#s'+(i+1)))}catch(e){}
       return}
     if(now)S.forEach(function(s){s.classList.add('jump')});
