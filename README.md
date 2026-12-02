@@ -2,11 +2,18 @@
 
 Our DSGN 212 final presentation (Sydney and Michelle) as one scrolling page.
 
-Open `index.html` in a browser, or use the GitHub Pages link for this repo.
+Open `index.html` in a browser, or use the GitHub Pages link for this repo. This is the final deck (32 slides), the same one as the Shoal full scroll artifact.
 
 - Scroll, use the ↑ ↓ buttons in the corner, or the arrow keys, to move slide by slide
 - Press F for full screen
 - Add `#s12` to the address to jump to a slide
+- Page 0 holds the intro video. It waits until you press Space, then → goes to the cover
+- M opens the slide menu, G the gallery, S the speaker view
+- Speaker notes here come from `notes.json`, a snapshot of the notes in the artifact. Edits made on this page stay in your browser only
+
+## Earlier versions
+
+`v1.html` is the original deck that used to be `index.html`.
 
 ## v2 (shorter cut)
 

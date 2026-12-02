@@ -1,0 +1,126 @@
+{
+ "Refine": {
+  "text": "[Draft] Every change here was about taking weight off. Here's each one, before and after:\n\n1. Rings removed. In v1 the rings showed how each person was doing. They scored lowest, 2.7, and people said they felt like scoring each other. So we cut them.\n\n2. App first. Some people liked the jars and some didn't, and the kit's opening pages confused people. So now the app works fully without the jars. We kept the kit because it's a shared, visible surface in the home, which answers our top criterion. Testing pushed us to lead with the app, and the kit became an ambient layer.\n\n3. More color options. The glow colors scored 3.7. Every participant had their own idea of what a color should mean, and we wanted options that work for different kinds of color blindness. So people can choose, but we kept yellow and blue as the defaults: they match our brand, yellow reads as urgent without being as jarring as red, and blue is calm.\n\n4. Hand-offs confirmed. In v1, no one could tell when a hand-off had landed. Now you see when the other person accepts it.\n\n5. Suggested tasks. Building the task list from a blank page scored 3.2, so setup now suggests tasks.\n\n6. AI optional. In v1 we planned an AI you could ask questions. AI suggestions scored 2.8, and comfort with AI ranged from 1 to 4, so Pebble is now optional and can be switched off.",
+  "who": "Michelle"
+ },
+ "Compare": {
+  "text": "[Draft] We looked at what families use today. Group chats, calendars and binders are where most of it lives. Apps like Lotsa Helping Hands, ianacare and CaringBridge are built for updates and for outside helpers signing up, not for splitting the work inside the family. Skylight lives in the home, but it's only a calendar. Nothing we found was both something in the home and built for splitting the work inside the family. That's the gap Shoal sits in.",
+  "who": "Michelle"
+ },
+ "F-f03": {
+  "text": "The kit is the same idea on a shelf: a jar for each person, and a stone for each task, so anyone walking by can see who's carrying what.",
+  "who": "Sydney"
+ },
+ "F-f09": {
+  "text": "[Draft] Hand-offs, just this once or from now on. This was the highest-rated part in testing, 4.8 out of 5, and it answers Kyle, who carried everything alone.",
+  "who": "Michelle"
+ },
+ "F-f02": {
+  "text": "Onboarding is five steps:\n\n1. Info on the person in care\n2. Adding the main caregiving circle\n3. Figuring out tasks - either manually written or AI suggested\n4. Syncing calendars\n5. Splitting up who does what based on schedules, either manually written or AI suggested",
+  "who": "Sydney"
+ },
+ "Problem": {
+  "text": "That gave us our problem statement. \n\nSolving for a family member that's became the default coordinator of a loved one's end-of-life care. The tasks live in group texts, phone calls and their own head, and no one can see who's carrying what. It makes them feel exhausted, alone, and like I'm failing, even when they are doing everything they can.\n\nSo our question became: how might we help a family share the work of caring for someone at the end of life, so that no one person carries it alone?",
+  "who": "Michelle"
+ },
+ "F-f15": {
+  "text": "[Draft] Here's Pebble in use. You just tell it what's going on, like \"Can you plan my week?\" It suggests tasks, and you pick which ones to add. It tells you what it added, and you can undo it. And you can ask what comes first. Pebble never acts on its own; the family always decides. That's why it's optional: comfort with AI ranged from 1 to 4.",
+  "who": "Michelle"
+ },
+ "Insights": {
+  "text": "We collected 251 notes and quotes from the five interviews and distilled them into five insights.\n\n1. People work around the system, not through it. When nothing fits, people build their own tools. Linda made a medication binder and her aunt ran a color-coded calendar. Kyle found a clinical trial for his mom that her own oncologist didn't know about.\n\n2. Professionals care like family, but have no say. Lark brings supplies from his own bag and small comforts for patients. Amanda stays with a family through everything, but she isn't family, so in the end it isn't her call.\n\n3. Guilt and grief don't wait for the death. Linda felt guilty on a trip while her grandmother was in poor health, and ashamed of the thoughts she had on hard days. Kyle still carries guilt about decisions he made for his mom. As he put it, \"It never really goes away.\"\n\n4. How the family shows up changes everything. Bryan's big family split the roles and checked on each other in pairs. He told us, \"I thought the best resource was family.\" Kyle's support network was much smaller, and he carried much more of it alone.\n\n5. No one person holds the whole picture. Linda said there was no single coordinator, and each member of her family had different info. Amanda described herself as \"that layer in between\" everything as a doula, but not everyone has access to one.\n\nOf our five insights, two shaped what we built.",
+  "who": "Sydney"
+ },
+ "F-f11": {
+  "text": "[Draft] This is how the weight spreads past the immediate family. The trusted circle and a public code let friends and neighbors take a task or chip in, and the family can say thank you. Why: Bryan said, \"I thought the best resource was family,\" and everyone wants to help but can't see what's left.",
+  "who": "Michelle"
+ },
+ "F-f06": {
+  "text": "Home shows a jar for each person, so you can see who's carrying what. You can also see your own jar easily",
+  "who": "Sydney"
+ },
+ "P-Story": {
+  "text": "This is the storyboard we created to imagine the journey.\n\nBefore Shoal, one daughter handles every call, refill and note on her own. \n\nAfter getting Shoal the family sets up the kit together, one jar for each of them. \n\nIn the morning, a yellow stone in her jar means Dad's refill is due today. She can't leave the house, so she easily hands the task off in the app, and her brother says yes. ",
+  "who": "Sydney"
+ },
+ "Tested": {
+  "text": "[Draft] We took that first prototype back to the same five people: five remote sessions, about 50 minutes each, October 12 to 15. Each session had four parts. A think-aloud walkthrough, where they saw the jars first and told us what they thought each part did. An expert review from the hospice nurse and the doula. A 1 to 5 rating of each part, where we always asked why. And a ranking of our five design criteria.",
+  "who": "Michelle"
+ },
+ "C1-Meet": {
+  "text": "This is Shoal v1, before testing.\n\nThe jar: every person in the family has a jar on a shared shelf, and every task is a stone. Why something physical? It's a shared, visible surface in the home. Anyone walking by can see who's carrying what without opening an app, which supported our top criteria of being easy to see who's doing what.\n\nThe glow tells you a stone's state. White is a task nobody has taken yet, blue is assigned, and yellow is urgent. WE chose colors that felt calm, but still could gently convey urgency. When the light goes off, the task is done or inactive.\n\nThe app would show everything in depth: each stone opens to its task, with steps, notes and who's helping, and you can hand a task off from anywhere.\n\nWe also planned an AI you could ask questions and that could suggest tasks, since there is so much information being held.",
+  "who": "Sydney"
+ },
+ "Matrix": {
+  "text": "[Draft] We asked each participant to rank our five design criteria. We had seeing who's doing what first. Every one of them put takes weight off first or second. This flipped our priorities: taking weight off became the job of the final product.",
+  "who": "Michelle"
+ },
+ "Idea": {
+  "text": "Our first idea was a stone jar, where every task is a stone in a jar on the kitchen counter. \n\nIt would have colored rocks to show the status of task, and rings to show external responsibilities outside of caregiving.\n\nAnd an electronic base that glows when someone is handling a lot. ",
+  "who": "Sydney"
+ },
+ "Stats": {
+  "text": "[Draft] On average 2.5 people help someone at the end of life, but almost half of caregivers have no one else helping, and only 12% share it equally. And only 19% use any shared task tool. So the help is there. What's missing is a way to coordinate it.",
+  "who": "Michelle"
+ },
+ "F-f08": {
+  "text": "[Draft] Inside a task, you check off each step. When every step is done, the stone in your jar goes dark. Steps make progress visible, which matters because in testing no one could tell when a hand-off had landed.",
+  "who": "Sydney"
+ },
+ "Hook": {
+  "text": "[Draft] When someone you love is nearing the end of life, one person usually ends up running everything. It looks like this group chat. The hospice nurse is coming Thursday, Bill can't make it, nobody has the pharmacy login, and someone asks who's picking up Dad's meds. And one person answers, \"Me, I guess.\" Everyone wants to help. No one can see what's left.",
+  "who": "Michelle"
+ },
+ "Thanks": {
+  "text": "[Draft] Thank you to Bryan, Kyle, Lark, Amanda and Linda, who gave us their time and their stories. You can try Shoal with the QR code. We're happy to take questions.",
+  "who": "Michelle"
+ },
+ "Criteria2": {
+  "text": "We set five design criteria every idea had to meet, and ranked them. \n\n1. First, easy to see who's doing what.\n2. Easy to learn and use\n3. Takes weight off\n4. Shares the work fairly\n5. Fits the family and their beliefs. ",
+  "who": "Sydney"
+ },
+ "F-f01": {
+  "text": "So here's the final product: a shared task app, and a home kit that works alongside it.",
+  "who": "Sydney"
+ },
+ "Next": {
+  "text": "[Draft] There's a lot we couldn't test yet: five participants, one remote session each, and no real homes. Next, we'd partner with hospices to give the kit to families when home care begins. Then pilot in real homes, following a few families for weeks, and check in on the caregiver too. And later, build it to last: a kit that can be manufactured, and care data kept private.",
+  "who": "Michelle"
+ },
+ "People": {
+  "text": "We interviewed five people: \n\nthree family caregivers, Bryan, Kyle and Linda, \n\nand two end-of-life professionals, Lark, a hospice night nurse, and Amanda, a doula. That gave us both sides of the same experience. \n\nEach had a different pain point. \n1. Bryan's dad went from diagnosis to passing in about three and a half months, so he had to be there for everyone with no time to process. \n2. Kyle's dad deferred every medical decision to him, so he did the research and pushed for his mom's care on his own. \n3. Linda held her grandmother's care together with workarounds, a medication binder and a shared calendar, while her dad and aunt fought over care, and then felt guilty for being overwhelmed.\n\n4. Lark spends his visits teaching families what to expect, with very little support behind him as a nurse. \n5. And Amanda had no tool that fit her work, so she built her own: a spreadsheet workbook with around 18 tabs for each client's legal and financial info, contacts and wishes, plus her own card decks for hard conversations. Everything about a client's care lives in pieces she has to hold together herself. ",
+  "who": "Sydney"
+ },
+ "Stories": {
+  "text": "1. How the family shows up changes everything. Bryan's family took turns checking on each other at the hospital. We wanted to build on that strength, but also figure out how to improve it's reach from just immediate close by family. So Shoal is built for a caregiving unit of several people.\n\n2. No one person holds the whole picture. So Shoal gives the family one place where everyone can see what's still unfinished.",
+  "who": "Sydney"
+ },
+ "F-f05": {
+  "text": "If the family has a kit, they pair it from the phone in five steps\n\nplug in the bases, fill each jar, the stones pair with bluetooth, and then set rock colors. \n\nFamilies without a kit skip all of this, because the app works on its own.",
+  "who": "Sydney"
+ },
+ "F-f10": {
+  "text": "[Draft] The care team can be brought in with view-only access, and the family can ask them questions in writing. Why: Lark told us the people deciding aren't the ones doing the work.",
+  "who": "Michelle"
+ },
+ "ReflectM": {
+  "text": "Our reflection.\n\nFor me, research is a lot of small steps, and the biggest lesson was to understand what people need before falling for a design, like our rings. \n\nFor Michelle, in grief a solution that makes sense isn't always one people want, and empathy means feeling with people without getting pulled in.",
+  "who": "Sydney"
+ },
+ "F-f12": {
+  "text": "[Draft] Pebble is an AI helper built into the app, and it's optional. It notices when one person's jar is getting heavy and suggests who could take something. You can ask it things, let it suggest who takes what, or switch it off. It gives no medical advice. Why optional: comfort with AI ranged from 1 to 4.",
+  "who": "Michelle"
+ },
+ "Main": {
+  "text": "[Draft] Hi, we're Michelle and Sydney, Team Matcha. This is Shoal: a shared task app and a home kit that help a family split the work of caring for someone at the end of life, so it doesn't all land on one person.",
+  "who": "Michelle"
+ },
+ "Ratings": {
+  "text": "[Draft] Here's how each part scored, from 1, very hard, to 5, very easy. Handing off a task scored highest, at 4.8. AI suggestions split people, at 2.8, and comfort with AI ranged from 1 to 4. The rings scored lowest, at 2.7, because they felt like scoring each other. Amanda put it this way: \"There'd be, like, this unspoken competition going on, which is not pleasant.\"",
+  "who": "Michelle"
+ },
+ "F-f07": {
+  "text": "Adding a task turns it into a stone. \n\nA bigger job makes a bigger stone, so the family can see how much each person is really carrying.",
+  "who": "Sydney"
+ }
+}
