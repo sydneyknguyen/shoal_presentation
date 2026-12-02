@@ -1,6 +1,6 @@
 {
  "C1-Meet": {
-  "text": "This is Shoal v1, before testing.\n\nThe jar: every person in the family has a jar on a shared shelf, and every task is a stone. Why something physical? Anyone walking by can see who's carrying what without opening an app, which supported our top criterion, easy to see who's doing what.\n\nThe glow tells you a stone's state. White is a task nobody has taken yet, blue is assigned, and yellow is urgent. We chose calm colors that could still gently signal urgency. When the light goes off, the task is done.\n\nThe app shows everything in depth, and you can hand a task off from anywhere. We also planned an AI you could ask questions, since there's so much information to hold.",
+  "text": "This is Shoal v1, before testing. Every task is a stone, and every person has a jar.\n\nIt works in three steps. One, glance at the shelf: a glowing stone means something is waiting, so anyone walking by can see who's carrying what. Two, open it in the app: each stone opens to its task, with the steps, notes and who's helping. And three, hand it off from anywhere: ask someone else to take it, just this once or for good.\n\nWe also planned an AI helper to suggest tasks.",
   "who": "Sydney"
  },
  "Compare": {
@@ -68,11 +68,11 @@
   "who": "Michelle"
  },
  "Idea": {
-  "text": "Our first idea was a stone jar, where every task is a stone in a jar on the kitchen counter. \n\nIt would have colored rocks to show the status of task, and rings to show external responsibilities outside of caregiving.\n\nAnd an electronic base that glows when someone is handling a lot. ",
+  "text": "Our first idea came from three sticky notes. A stone jar on the kitchen counter, where each task is a stone. Glowing rocks, where the color shows who has the task. And a base that lights up when someone is handling a lot. We also had rings for everything people carry outside of caregiving, but we later cut those.",
   "who": "Sydney"
  },
  "Insights": {
-  "text": "We collected 251 notes and quotes from the five interviews and distilled them into five insights.\n\n1. People work around the system, not through it. When nothing fits, they build their own tools, like Linda's medication binder.\n2. Professionals care like family, but have no say. Lark brings supplies from his own bag, and Amanda stays through everything, but in the end it isn't their call.\n3. Guilt and grief don't wait for the death. Kyle still carries guilt about decisions he made for his mom. As he put it, \"It never really goes away.\"\n4. How the family shows up changes everything. Bryan's big family split the roles. He told us, \"I thought the best resource was family.\" Kyle carried much more of it alone.\n5. No one person holds the whole picture. Each person in Linda's family had different info, and Amanda described herself as \"that layer in between.\"\n\nOf our five insights, two shaped what we built.",
+  "text": "From those interviews, we pulled 251 notes and found five insights.\n\nOne: people work around the system, not through it. When nothing fits, they build their own binders and spreadsheets.\nTwo: professionals care like family, but they have no say in the decisions.\nThree: guilt and grief start long before the death.\nFour: how the family shows up changes everything. When the work is shared, it's lighter.\nAnd five: no one person holds the whole picture. The information is spread across people and places.\n\nThe last two shaped Shoal the most. We wanted to build on families who already help each other, and give them one place where everyone can see what's still left to do.",
   "who": "Sydney"
  },
  "Main": {
@@ -92,7 +92,7 @@
   "who": "Sydney"
  },
  "People": {
-  "text": "We interviewed five people: three family caregivers, Bryan, Kyle and Linda, and two end-of-life professionals, Lark, a hospice night nurse, and Amanda, a doula. That gave us both sides of the same experience.\n\n1. Bryan's dad went from diagnosis to passing in about three and a half months, so he had to be there for everyone with no time to process.\n2. Kyle's dad deferred every medical decision to him, so he researched and pushed for his mom's care on his own.\n3. Linda held her grandmother's care together with workarounds while her dad and aunt fought over care.\n4. Lark spends his visits teaching families what to expect, with very little support behind him.\n5. And Amanda had no tool that fit her work, so she built her own spreadsheet with around 18 tabs for each client.",
+  "text": "We interviewed five people: three family caregivers, Bryan, Kyle and Linda, and two end-of-life professionals, Lark, a hospice night nurse, and Amanda, an end-of-life doula.\n\nBryan cared for his dad with his siblings. It all happened in about three months, so he never had time to process.\n\nKyle coordinated his mom's cancer care for years. He did all the research himself, and her care team didn't always listen.\n\nLinda cared for her grandmother in shifts with her dad and aunt. She held it together with workarounds while they argued, and felt guilty for wanting it to end.\n\nLark visits families at night, with so little time that he can't teach them everything they need.\n\nAnd Amanda had no tool that fit her work as a doula, so she built her own to keep each client's plans in one place.",
   "who": "Sydney"
  },
  "Problem": {
@@ -114,10 +114,6 @@
  "Stats": {
   "text": "[Draft] On average 2.5 people help someone at the end of life, but almost half of caregivers have no one else helping, and only 12% share it equally. And only 19% use any shared task tool. So the help is there. What's missing is a way to coordinate it.",
   "who": "Michelle"
- },
- "Stories": {
-  "text": "1. How the family shows up changes everything. Bryan's family took turns checking on each other at the hospital. We wanted to build on that strength, but also figure out how to improve its reach from just immediate close by family. So Shoal is built for a caregiving unit of several people.\n\n2. No one person holds the whole picture. So Shoal gives the family one place where everyone can see what's still unfinished.",
-  "who": "Sydney"
  },
  "Tested": {
   "text": "[Draft] We took that first prototype back to the same five people: five remote sessions, about 50 minutes each, October 12 to 15. Each session had four parts. A think-aloud walkthrough, where they saw the jars first and told us what they thought each part did. An expert review from the hospice nurse and the doula. A 1 to 5 rating of each part, where we always asked why. And a ranking of our five design criteria.",
