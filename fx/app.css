@@ -1,0 +1,44 @@
+/* Shoal app screens, rebuilt from the SwiftUI source (1pt = 1px on a 390pt-wide screen) */
+.phone{position:absolute;aspect-ratio:1350/2760;filter:drop-shadow(0 28px 34px rgba(8,26,70,.24))}
+.phone .scrw{position:absolute;left:5.333%;top:2.5%;width:89.333%;height:95%;border-radius:12.6%/6.1%;overflow:hidden;background:#fff}
+.phone .bz{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.scr{position:absolute;left:0;top:0;width:390px;height:848px;transform:scale(var(--k,.7));transform-origin:0 0;overflow:hidden;
+  background:linear-gradient(180deg,#ecf4ff 0%,#fbf7f0 19%,#fff 65%,#f0f7ff 100%);font-family:'Figtree',system-ui,sans-serif;color:#22262e;line-height:1.25;text-align:left}
+.scr *{box-sizing:border-box}
+.scr p{margin:0}
+.sbar{height:54px;display:flex;align-items:center;justify-content:space-between;padding:8px 34px 0 42px;font-size:16px;font-weight:600;color:#000}
+.sbar i{width:66px;height:12px;border-radius:3px;background:linear-gradient(90deg,#000 0 30%,transparent 30% 38%,#000 38% 62%,transparent 62% 70%,#000 70%)}
+.pd{padding:6px 20px 0}
+.nav{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+.nav svg{width:20px;height:20px}
+.ttl{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1;color:#13315d;letter-spacing:-.01em}
+.eyb{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.meta{font-size:15px;color:#5b6069}
+.scr .sec-h{font-size:14px;font-weight:600;color:#4f5560;padding:0 4px;margin:16px 0 8px}
+.glass{background:rgba(255,255,255,.62);border-radius:22px;padding:16px;box-shadow:0 8px 12px rgba(33,38,46,.05),inset 0 0 0 1px #fff}
+.pearl{border-radius:20px;padding:14px;border:2px solid transparent;background:linear-gradient(135deg,#fbf5f0,#f0e9fa 50%,#e7f1f5) padding-box,conic-gradient(#c9b4ee,#f1c9ae,#b3d8e8,#d6bdee,#c9b4ee) border-box;box-shadow:0 8px 14px rgba(120,100,160,.22)}
+.pchip{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:18px;font-size:14px;font-weight:600;color:#6a5a8c;
+  border:1.5px solid transparent;background:linear-gradient(#ffffffe6,#ffffffe6) padding-box,linear-gradient(90deg,#c9b4ee,#f1c9ae,#b3d8e8) border-box}
+.spk{width:13px;height:13px;flex:none}
+.pbtn{height:52px;border-radius:26px;background:#2070d9;color:#fff;font-size:15.5px;font-weight:600;display:grid;place-items:center;box-shadow:0 6px 8px rgba(32,112,217,.28)}
+.botm{position:absolute;left:0;right:0;bottom:0;padding:10px 20px 30px;background:linear-gradient(180deg,rgba(240,247,255,0),rgba(240,247,255,.95) 40%)}
+.st{display:inline-block;border-radius:50%;flex:none}
+.st.u{background:radial-gradient(circle at 38% 28%,#fff5d6,#f6d27c 42%,#d9a23a);box-shadow:0 0 5px rgba(246,196,92,.6)}
+.st.p{background:radial-gradient(circle at 38% 28%,#e6f2ff,#6fa3d6 42%,#33597f)}
+.st.i{background:radial-gradient(circle at 38% 28%,#fff,#d3e9fc 42%,#98c4ec);box-shadow:0 0 5px rgba(140,196,246,.55)}
+.st.o{background:radial-gradient(circle at 38% 28%,#fff,#eef1f5 42%,#cfd5dd);box-shadow:0 0 0 1px rgba(19,49,93,.08),0 2px 4px rgba(33,38,46,.12)}
+.st.d{background:radial-gradient(circle at 38% 28%,#ececec,#cfcfcf 42%,#a9abae)}
+.av{display:inline-grid;place-items:center;border-radius:50%;color:#fff;font-weight:600;flex:none}
+.tabs{position:absolute;left:14px;right:14px;bottom:22px;height:64px;border-radius:32px;background:rgba(255,255,255,.9);box-shadow:0 8px 24px -12px rgba(19,49,93,.45),inset 0 0 0 1px rgba(255,255,255,.9);display:flex;justify-content:space-around;align-items:center;padding:0 6px}
+.tabs div{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-weight:600;color:#4f5560;width:64px;padding:6px 0;border-radius:22px}
+.tabs div.on{color:#2070d9;background:rgba(32,112,217,.1)}
+.tabs svg{width:22px;height:22px}
+.jars{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center}
+.jar{position:relative;width:62px;height:90px}
+.jar .gl{position:absolute;left:3px;right:3px;top:4px;bottom:3px;border-radius:6px 6px 18.6px 18.6px;background:linear-gradient(90deg,rgba(65,142,243,.09),rgba(65,142,243,.025) 30%,rgba(65,142,243,.025) 70%,rgba(65,142,243,.1));box-shadow:inset 0 0 0 1.5px rgba(19,49,93,.2)}
+.pile{position:absolute;left:0;right:0;bottom:9px;display:flex;flex-direction:column-reverse;align-items:center}
+.pile .r{display:flex;margin-top:-2.5px}.pile .r:last-child{margin-top:0}.pile .r.o{transform:translateX(2px)}
+.pile .st{width:14px;height:10px}
+.jn{font-size:12.4px;font-weight:600;margin-top:4px;text-align:center}.jh{font-size:11.4px;color:#5b6069;text-align:center}
+.tap{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(32,112,217,.25);box-shadow:0 0 0 2px #fff;opacity:0;pointer-events:none;z-index:9}
+@keyframes tapA{0%{opacity:0;transform:scale(.4)}25%{opacity:1;transform:scale(.85)}45%{transform:scale(.65)}100%{opacity:0;transform:scale(1.6)}}

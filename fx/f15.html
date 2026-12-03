@@ -1,174 +1,173 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ask Pebble, then you decide.</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400;500,0,1&display=swap"><style>
-:root{--bg:#F4F6FA;--fg:#13315d;color-scheme:light}
-body{margin:0;background:var(--bg);color:var(--fg);overflow-x:hidden}
-#stage{width:1920px;background:#F4F6FA;font-family:'Figtree',system-ui,sans-serif;color:#13315d;display:flex;flex-direction:column;transform-origin:0 0}
-#stage img{max-width:none}
-
-
-a{color:#2070d9}a:hover{color:#13315d}
-.fr{font-family:'Fraunces',Georgia,serif;font-variation-settings:'SOFT' 0,'WONK' 1;font-weight:400}
-.st{display:block;width:120px;height:88px;border-radius:50%}
-.st.u{background:radial-gradient(circle at 38% 28%,#fff5d6,#f6d27c 42%,#d9a23a);box-shadow:0 0 34px rgba(246,196,92,.6)}
-.st.p{background:radial-gradient(circle at 38% 28%,#ffffff,#d3e9fc 42%,#98c4ec);box-shadow:0 0 34px rgba(140,196,246,.55)}
-.st.o{background:radial-gradient(circle at 38% 28%,#ffffff,#eef1f5 42%,#cfd5dd);box-shadow:0 0 34px rgba(255,255,255,.95)}
-.st.d{background:radial-gradient(circle at 38% 28%,#ececec,#cfcfcf 42%,#a9abae);box-shadow:0 6px 10px rgba(33,38,46,.12)}
-/* Shoal components, rebuilt from the SwiftUI source at 1pt = 1px and scaled with zoom */
-.sh{font-family:'Figtree',system-ui,sans-serif;color:#22262e;text-align:left;line-height:1.25;--sp:cubic-bezier(.34,1.45,.64,1);--out:cubic-bezier(.2,.8,.2,1)}
-.sh *{box-sizing:border-box}
-.sh p{margin:0}
-.sh .tile{width:362px;padding:16px;border-radius:26px;background:rgba(255,255,255,.72);box-shadow:0 10px 13px rgba(19,49,93,.12),inset 0 0 0 1px rgba(255,255,255,.9);display:flex;flex-direction:column;gap:10px}
-.sh .glass{width:362px;padding:16px;border-radius:22px;background:rgba(255,255,255,.62);box-shadow:0 8px 12px rgba(33,38,46,.05),inset 0 0 0 1px #fff}
-.sh .t16{font-size:16px;font-weight:600}
-.sh .sw{display:inline-grid}.sh .sw>*{grid-area:1/1}
-.sh .s{position:relative;display:block;border-radius:50%;flex:none}
-.sh .M{width:13.8px;height:10.1px}.sh .L{width:18.6px;height:13.6px}
-.sh .u{background:radial-gradient(circle at 38% 28%,#fff5d6,#f6d27c 42%,#d9a23a);box-shadow:0 0 4px rgba(246,196,92,.6)}
-.sh .p{background:radial-gradient(circle at 38% 28%,#fff,#d3e9fc 42%,#98c4ec);box-shadow:0 0 4px rgba(140,196,246,.55)}
-.sh .pd{background:radial-gradient(circle at 38% 28%,#e6f2ff,#6fa3d6 42%,#33597f);box-shadow:0 0 4px rgba(140,196,246,.55)}
-.sh .d{background:radial-gradient(circle at 38% 28%,#ececec,#cfcfcf 42%,#a9abae);box-shadow:0 2px 3px rgba(33,38,46,.12)}
-.sh .bd{position:absolute;right:-3.3px;top:-2.7px;width:11px;height:11px;border-radius:50%;background:#a07624;box-shadow:0 0 0 1.5px #fff;color:#fff;font:800 7.9px/11px 'Figtree',sans-serif;text-align:center}
-.sh .rowj{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center}
-.sh .col{display:flex;flex-direction:column;align-items:center;gap:4px}
-.sh .n{font-size:12.4px;font-weight:600;line-height:1.2}
-.sh .h{font-size:11.4px;color:#5b6069;line-height:1.2;font-variant-numeric:tabular-nums}.sh .h.am{color:#c98a1b}
-.sh .jar{position:relative;width:62px;height:90px}
-.sh .jar .gl{position:absolute;left:3px;right:3px;top:4px;bottom:3px;border-radius:6px 6px 18.6px 18.6px;background:linear-gradient(180deg,transparent 90%,rgba(19,49,93,.08) 93%),linear-gradient(90deg,rgba(65,142,243,.09),rgba(65,142,243,.025) 30%,rgba(65,142,243,.025) 70%,rgba(65,142,243,.1));box-shadow:inset 0 0 0 1.5px rgba(19,49,93,.2)}
-.sh .jar img{position:absolute;left:3px;top:4px;width:56px;height:83px;max-width:none;border-radius:6px 6px 18.6px 18.6px;pointer-events:none}
-.sh .pile{position:absolute;left:0;right:0;bottom:9px;display:flex;flex-direction:column-reverse;align-items:center}
-.sh .pile .r{display:flex;margin-top:-2.5px}.sh .pile .r:last-child{margin-top:0}.sh .pile .r.o{transform:translateX(2.1px)}
-.sh .fly{z-index:5;animation:shFly 9s infinite}
-.sh .fly::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px;border-radius:50%;border:1.5px solid #2070d9;opacity:0;animation:shTap 9s infinite}
-.sh .a1{animation:shA 9s infinite}.sh .a2{opacity:0;animation:shB 9s infinite}
-@keyframes shTap{0%,3%{opacity:0;transform:scale(.4)}7%{opacity:.9;transform:scale(.8)}12%,100%{opacity:0;transform:scale(1.25)}}
-@keyframes shFly{0%,12%{transform:translate(0,0);opacity:1;animation-timing-function:cubic-bezier(.3,0,.2,1)}22%{transform:translate(0,-74px) scale(1.25);animation-timing-function:cubic-bezier(.4,0,.2,1)}34%{transform:translate(-91.8px,-74px) scale(1.25);animation-timing-function:cubic-bezier(.5,0,.6,1)}42%{transform:translate(-91.8px,-9.2px);animation-timing-function:var(--sp)}45%{transform:translate(-91.8px,-12.5px)}48%,90%{transform:translate(-91.8px,-9.2px);opacity:1}94%{transform:translate(-91.8px,-9.2px);opacity:0}95%{transform:translate(0,0);opacity:0}100%{transform:translate(0,0);opacity:1}}
-@keyframes shA{0%,42%{opacity:1}46%,92%{opacity:0}97%,100%{opacity:1}}
-@keyframes shB{0%,42%{opacity:0}46%,92%{opacity:1}97%,100%{opacity:0}}
-.sh .drop{animation:shDrop 9s infinite}
-.sh .toast{display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 12px;border-radius:999px;background:#13315d;color:#fff;font-size:13px;font-weight:600;box-shadow:0 8px 16px rgba(19,49,93,.25);animation:shToast 9s infinite}
-@keyframes shDrop{0%,24%{transform:translateY(-86px);opacity:0}27%{transform:translateY(-86px);opacity:1;animation-timing-function:cubic-bezier(.5,0,.7,.6)}38%{transform:translateY(0);animation-timing-function:var(--sp)}41%{transform:translateY(-3.5px)}45%,90%{transform:translateY(0);opacity:1}95%,100%{transform:translateY(0);opacity:0}}
-@keyframes shToast{0%,42%{opacity:0;transform:translateY(-10px);animation-timing-function:var(--sp)}49%,90%{opacity:1;transform:translateY(0)}95%,100%{opacity:0;transform:translateY(-10px)}}
-.sh .hd{display:flex;justify-content:space-between;align-items:baseline}
-.sh .t17{font-size:17px;font-weight:600}.sh .m15{font-size:15px;color:#5b6069}
-.sh .bar{height:6px;border-radius:3px;background:rgba(65,142,243,.16);margin:10px 0 4px;overflow:hidden}
-.sh .bar i{display:block;height:100%;width:33.33%;border-radius:3px;background:#2070d9;animation:shBar 9s infinite}
-.sh .stp{display:flex;align-items:center;gap:12px;padding:8px 0;min-height:60px}
-.sh .sep{height:1px;background:rgba(227,225,220,.8)}
-.sh .cb{position:relative;width:24px;height:24px;border-radius:6px;background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1.5px #b7bcc4;flex:none}
-.sh .cb svg{position:absolute;left:6px;top:6px;width:12px;height:12px}
-.sh .cb.on{background:#2070d9;box-shadow:none}
-.sh .cb.c2{animation:shCb2 9s infinite}.sh .cb.c2 svg{animation:shCk2 9s infinite}
-.sh .cb.c3{animation:shCb3 9s infinite}.sh .cb.c3 svg{animation:shCk3 9s infinite}
-.sh .sl{flex:1;display:flex;flex-direction:column;gap:2px}
-.sh .l155{font-size:15.5px;font-weight:600}
-.sh .av{border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px #fff,0 1px 3px rgba(33,38,46,.18);flex:none}
-.sh .lk{font-size:13px;font-weight:600;color:#2070d9}
-.sh .add{display:flex;align-items:center;gap:8px;min-height:44px;margin-top:2px;font-size:15px;font-weight:600;color:#2070d9}
-.sh .btn{height:52px;border-radius:26px;background:#2070d9;color:#fff;font-size:15.5px;font-weight:600;display:grid;place-items:center;box-shadow:0 8px 14px rgba(32,112,217,.25)}
-.sh .btn .sw>*{text-align:center}
-.sh .btn.pr{animation:shPress 9s infinite}
-.sh .k1{animation:shK1 9s infinite}.sh .k2{opacity:0;animation:shK2 9s infinite}.sh .k3{opacity:0;animation:shK3 9s infinite}
-.sh .big{width:39px;height:28.6px;animation:shGlow 9s infinite}
-.sh .big .bd{animation:shK3o 9s infinite}
-.sh .dim{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 38% 28%,#ececec,#cfcfcf 42%,#a9abae);opacity:0;animation:shDim 9s infinite}
-@keyframes shBar{0%,14%{width:33.33%;animation-timing-function:var(--out)}22%,34%{width:66.66%;animation-timing-function:var(--out)}42%,92%{width:100%}97%,100%{width:33.33%}}
-@keyframes shCb2{0%,14%{background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1.5px #b7bcc4;transform:scale(1)}16%{transform:scale(.86)}20%,92%{background:#2070d9;box-shadow:inset 0 0 0 1.5px #2070d9;transform:scale(1)}97%,100%{background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1.5px #b7bcc4}}
-@keyframes shCk2{0%,15%{opacity:0;transform:scale(.3)}20%,92%{opacity:1;transform:scale(1)}97%,100%{opacity:0}}
-@keyframes shCb3{0%,34%{background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1.5px #b7bcc4;transform:scale(1)}36%{transform:scale(.86)}40%,92%{background:#2070d9;box-shadow:inset 0 0 0 1.5px #2070d9;transform:scale(1)}97%,100%{background:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1.5px #b7bcc4}}
-@keyframes shCk3{0%,35%{opacity:0;transform:scale(.3)}40%,92%{opacity:1;transform:scale(1)}97%,100%{opacity:0}}
-@keyframes shK1{0%,15%{opacity:1}18%,95%{opacity:0}98%,100%{opacity:1}}
-@keyframes shK2{0%,15%{opacity:0}18%,35%{opacity:1}38%,100%{opacity:0}}
-@keyframes shK3{0%,35%{opacity:0}38%,92%{opacity:1}96%,100%{opacity:0}}
-@keyframes shK3o{0%,58%{opacity:1}64%,92%{opacity:0}97%,100%{opacity:1}}
-@keyframes shPress{0%,54%{transform:scale(1)}57%{transform:scale(.96)}61%,100%{transform:scale(1)}}
-@keyframes shDim{0%,58%{opacity:0}66%,92%{opacity:1}97%,100%{opacity:0}}
-@keyframes shGlow{0%,58%{box-shadow:0 0 12px rgba(246,196,92,.6)}66%,92%{box-shadow:0 3px 5px rgba(33,38,46,.12)}97%,100%{box-shadow:0 0 12px rgba(246,196,92,.6)}}
-.sh .ho{width:362px;display:flex;flex-direction:column;gap:12px}
-.sh .line{display:flex;align-items:center;gap:14px;padding:12px;border-radius:18px;background:rgba(255,255,255,.62);box-shadow:0 8px 12px rgba(33,38,46,.05),inset 0 0 0 1px #fff}
-.sh .line .sx{width:40px;display:grid;place-items:center}
-.sh .m13{font-size:13px;color:#5b6069}
-.sh .ch{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.sh .cc{padding:14px;border-radius:16px;background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px #dde1e6;display:flex;flex-direction:column;gap:3px}
-.sh .cc b{font-size:15px;font-weight:600;color:#22262e}.sh .cc span{font-size:12.5px;color:#5b6069}
-.sh .cc.x1{animation:shOff 9s infinite}.sh .cc.x1 b{animation:shOffT 9s infinite}
-.sh .cc.x2{animation:shOn 9s infinite}.sh .cc.x2 b{animation:shOnT 9s infinite}
-.sh .who{font-size:14px;font-weight:600;color:#4f5560;padding:4px 4px 0}
-.sh .rows{padding:8px;border-radius:22px;background:rgba(255,255,255,.62);box-shadow:0 8px 12px rgba(33,38,46,.05),inset 0 0 0 1px #fff}
-.sh .rw{display:flex;align-items:center;gap:12px;padding:10px 8px}
-.sh .rw+.rw{border-top:1px solid rgba(60,60,67,.14)}
-.sh .rd{position:relative;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1.6px #c4c8ce;flex:none}
-.sh .rd i{position:absolute;inset:0;border-radius:50%;background:#2070d9;display:grid;place-items:center;opacity:0;transform:scale(.5);animation:shPick 9s infinite}
-.sh .rd svg{width:11px;height:11px}
-.sh .btn.q1{animation:shBtn 9s infinite}
-.sh .q1 .a1{animation-name:shQA}.sh .q1 .a2{animation-name:shQB}
-@keyframes shOff{0%,14%{background:rgba(255,255,255,.95);box-shadow:inset 0 0 0 2px #2070d9}19%,92%{background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px #dde1e6}97%,100%{background:rgba(255,255,255,.95);box-shadow:inset 0 0 0 2px #2070d9}}
-@keyframes shOffT{0%,14%{color:#2070d9}19%,92%{color:#22262e}97%,100%{color:#2070d9}}
-@keyframes shOn{0%,14%{background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px #dde1e6;transform:scale(1)}16%{transform:scale(.97)}19%,92%{background:rgba(255,255,255,.95);box-shadow:inset 0 0 0 2px #2070d9;transform:scale(1)}97%,100%{background:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1px #dde1e6}}
-@keyframes shOnT{0%,14%{color:#22262e}19%,92%{color:#2070d9}97%,100%{color:#22262e}}
-@keyframes shPick{0%,36%{opacity:0;transform:scale(.5);animation-timing-function:var(--sp)}42%,92%{opacity:1;transform:scale(1)}97%,100%{opacity:0;transform:scale(.5)}}
-@keyframes shBtn{0%,38%{opacity:.45}44%,92%{opacity:1}97%,100%{opacity:.45}}
-@keyframes shQA{0%,38%{opacity:1}42%,92%{opacity:0}97%,100%{opacity:1}}
-@keyframes shQB{0%,38%{opacity:0}42%,92%{opacity:1}97%,100%{opacity:0}}
-
-.sh .qc{width:362px;padding:14px;border-radius:22px;background:rgba(255,255,255,.86);box-shadow:0 10px 24px rgba(11,23,48,.18),inset 0 0 0 1px #fff;display:flex;flex-direction:column;gap:12px}
-.sh .qh{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:600;color:#4f5560}
-.sh .qh .sw{font-weight:400;color:#5b6069}
-.sh .qr{display:flex;align-items:flex-end;gap:8px}
-.sh .qn{font-size:12.5px;font-weight:600;color:#5b6069;padding-left:6px;margin-bottom:3px}
-.sh .qq{font-size:15.5px;line-height:1.3;color:#22262e;padding:9px 13px;background:rgba(19,49,93,.06);border-radius:18px 18px 18px 5px}
-.sh .qa{font-size:15.5px;line-height:1.3;color:#fff;padding:9px 13px;background:#2070d9;border-radius:18px 18px 5px 18px}
-.sh .qw{font-size:12.5px;color:#5b6069;padding-left:42px;align-self:start;animation:shQW 9s infinite}
-.sh .qar{justify-content:flex-end;padding-left:36px;transform-origin:100% 100%;animation:shQAn 9s infinite}
-@keyframes shQW{0%,30%{opacity:1}34%,93%{opacity:0}97%,100%{opacity:1}}
-@keyframes shQAn{0%,32%{opacity:0;transform:translateY(10px) scale(.6);animation-timing-function:cubic-bezier(.34,1.45,.64,1)}42%,92%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateY(0) scale(.96)}}
-@keyframes shQO{0%,38%{opacity:1}42%,93%{opacity:0}97%,100%{opacity:1}}
-
-/* frosted cards when sitting on an illustration */
-.sh .tile,.sh .glass,.sh .rows,.sh .line,.sh .qc{-webkit-backdrop-filter:blur(22px) saturate(1.2);backdrop-filter:blur(22px) saturate(1.2)}
-.sh .glass,.sh .rows,.sh .line{background:rgba(255,255,255,.84)}
-.sh .tile{background:rgba(255,255,255,.8)}
-.sh .cc{background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
-.sh .who{color:#fff;text-shadow:0 1px 6px rgba(11,23,48,.45)}
-
-.sh .sv{width:362px;padding:6px 16px;border-radius:22px;background:rgba(255,255,255,.84);box-shadow:0 8px 12px rgba(33,38,46,.05),inset 0 0 0 1px #fff}
-.sh .svr{display:flex;align-items:center;gap:14px;padding:10px 0}
-.sh .svr+.svr{border-top:1px solid rgba(60,60,67,.14)}
-.sh .ic{width:34px;height:34px;border-radius:50%;background:rgba(32,112,217,.1);display:grid;place-items:center;flex:none}
-.sh .tg2{position:relative;width:51px;height:31px;border-radius:16px;background:#2070d9;flex:none}
-.sh .tg2 i{position:absolute;top:2px;left:22px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.22)}
-.sh .tg2.an{animation:shTgOn 9s infinite}.sh .tg2.an i{animation:shTkOn 9s infinite}
-@keyframes shTgOn{0%,30%{background:#e3e4e8}36%,92%{background:#2070d9}97%,100%{background:#e3e4e8}}
-@keyframes shTkOn{0%,30%{left:2px;animation-timing-function:cubic-bezier(.34,1.45,.64,1)}36%,92%{left:22px}97%,100%{left:2px}}
-@media (prefers-reduced-motion:reduce){.sh *,.sh *::after{animation:none!important}}
-
-.sh .pearl{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:20px;border:2px solid transparent;background:linear-gradient(135deg,#fbf5f0,#f0e9fa 50%,#e7f1f5) padding-box,conic-gradient(#c9b4ee,#f1c9ae,#b3d8e8,#d6bdee,#c9b4ee) border-box;box-shadow:0 8px 14px rgba(120,100,160,.22);animation:shGone 9s infinite}
-.sh .ask{height:30px;padding:0 14px;border-radius:15px;background:#2070d9;color:#fff;font-size:13px;font-weight:600;display:grid;place-items:center;flex:none}
-.sh .form{border-radius:14px;background:#fff;box-shadow:0 8px 12px rgba(33,38,46,.05)}
-.sh .frow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;min-height:60px}
-.sh .frow+.frow{border-top:1px solid rgba(60,60,67,.14)}
-.sh .tg{position:relative;width:51px;height:31px;border-radius:16px;background:#2070d9;flex:none;animation:shTg 9s infinite}
-.sh .tg i{position:absolute;top:2px;left:22px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.22);animation:shTk 9s infinite}
-@keyframes shTg{0%,38%{background:#2070d9}44%,92%{background:#e3e4e8}97%,100%{background:#2070d9}}
-@keyframes shTk{0%,38%{left:22px;animation-timing-function:cubic-bezier(.34,1.45,.64,1)}44%,92%{left:2px}97%,100%{left:22px}}
-@keyframes shGone{0%,46%{opacity:1;transform:none}56%,90%{opacity:0;transform:translateY(8px) scale(.96)}97%,100%{opacity:1;transform:none}}
-
-
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pebble on or off. You stay in control.</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;500&display=swap">
+<link rel="stylesheet" href="app.css">
+<style>
+:root{color-scheme:light}
 html,body{margin:0;height:100%;overflow:hidden;background:#F4F6FA}
 #stage{width:1920px;height:1080px;background:#F4F6FA;font-family:'Figtree',system-ui,sans-serif;color:#13315d;display:flex;flex-direction:column;transform-origin:0 0}
 #stage>section{flex:none}
 #stage img{max-width:none}
-</style><style id="nowidow">h1,h2,h3,.fr{text-wrap:balance}p,li,div,span,figcaption,blockquote{text-wrap:pretty}</style><style id="sans-only">.fr,.sk-display{font-family:'Figtree',system-ui,sans-serif!important;font-variation-settings:normal!important;font-weight:600!important;letter-spacing:-.03em!important;font-style:normal!important}</style></head><body><div id="stage">
-  <section style="height: 1080px; position: relative; overflow: hidden">
-    <div style="position: absolute; left: 0; top: 96px; width: 1920px; display: flex; flex-direction: column; align-items: center; gap: 14px">
-      <p style="margin: 0; font-size: 20px; font-weight: 600; color: #2070d9">AI helper · optional</p>
-      <h2 class="fr" style="margin: 0; font-size: 64px; line-height: 1.04; letter-spacing: -0.02em">Ask Pebble, then you decide.</h2>
+.sec{position:relative;height:1080px;overflow:hidden;background:#F4F6FA}
+.wrap{position:absolute;inset:0}
+.wrap::before{content:"";position:absolute;inset:0;background:radial-gradient(1000px 700px at 75% 45%,rgba(201,180,238,.38),rgba(201,180,238,0) 70%);transition:opacity .8s}
+.off.wrap::before{opacity:0}
+.lft{position:absolute;left:120px;top:110px;width:700px;display:flex;flex-direction:column;gap:16px}
+.lft p,.lft h2{margin:0}
+.eb{font-size:20px;font-weight:600;color:#2070d9}
+.h{font-size:62px;line-height:1.04;font-weight:600;letter-spacing:-.03em}
+.sub{font-size:25px;line-height:1.4;color:#5b6069}
+.pr{margin-top:26px;display:flex;flex-direction:column}
+.pr div{display:flex;gap:18px;padding:20px 0;border-top:1.5px solid rgba(19,49,93,.12)}
+.pr div:last-child{border-bottom:1.5px solid rgba(19,49,93,.12)}
+.pr em{flex:none;width:48px;height:48px;border-radius:50%;background:rgba(32,112,217,.1);display:grid;place-items:center;font-style:normal}
+.pr em svg{width:24px;height:24px}
+.pr b{display:block;font-size:26px;font-weight:600;letter-spacing:-.02em}
+.pr span{display:block;font-size:19px;line-height:1.4;color:#5b6069;margin-top:4px}
+.state{position:absolute;left:940px;top:118px;display:flex;align-items:center;gap:12px;font-size:22px;font-weight:600}
+.state i{width:14px;height:14px;border-radius:50%;background:#2070d9;box-shadow:0 0 0 6px rgba(32,112,217,.15);transition:background .4s,box-shadow .4s}
+.off .state i{background:#a3a9b3;box-shadow:0 0 0 6px rgba(163,169,179,.2)}
+.state .sw{display:grid}.state .sw>*{grid-area:1/1;transition:opacity .4s}
+.k1{opacity:1}.k2{opacity:0}.off .k1{opacity:0}.off .k2{opacity:1}
+.phone.p1{left:940px;top:180px;width:390px}
+.phone.p2{left:1370px;top:180px;width:390px}
+.cap{position:absolute;top:990px;width:390px;text-align:center;font-size:19px;font-weight:600;color:#5b6069}
+/* settings list, iOS inset grouped */
+.lt{font-size:34px;font-weight:700;letter-spacing:-.02em;color:#000;padding:4px 20px 6px}
+.gh{font-size:13px;color:#6d6d72;text-transform:uppercase;letter-spacing:.02em;padding:18px 36px 7px}
+.grp{margin:0 20px;border-radius:12px;background:#fff;overflow:hidden}
+.li{display:flex;align-items:center;gap:12px;padding:11px 16px;min-height:52px;position:relative}
+.li+.li::before{content:"";position:absolute;left:16px;right:0;top:0;height:.5px;background:rgba(60,60,67,.29)}
+.li .t{flex:1}.li .t b{display:block;font-size:16px;font-weight:400;color:#22262e}.li .t span{display:block;font-size:13.5px;color:#5b6069;margin-top:1px}
+.chev{width:8px;height:13px;flex:none}
+.tg{position:relative;width:51px;height:31px;border-radius:16px;background:#34c759;flex:none;transition:background .3s}
+.tg i{position:absolute;top:2px;left:22px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.22);transition:left .35s cubic-bezier(.34,1.45,.64,1)}
+.tg.pb{background:#2070d9}
+.off .tg.pb{background:#e3e4e8}.off .tg.pb i{left:2px}
+.pbgrp{transition:box-shadow .5s}
+.pbgrp{box-shadow:0 0 0 3px rgba(201,180,238,.9)}
+.off .pbgrp{box-shadow:0 0 0 3px rgba(201,180,238,0)}
+.li .t .sw2{display:grid}.sw2>*{grid-area:1/1;transition:opacity .35s}
+.did{transition:opacity .4s,max-height .5s,min-height .5s,padding .5s;max-height:70px;overflow:hidden}
+.off .did{opacity:0;max-height:0;min-height:0;padding-top:0;padding-bottom:0}
+.sv .tap{left:356px;top:0}
+/* home */
+.pcard{transition:opacity .45s,transform .55s cubic-bezier(.22,.8,.24,1),max-height .6s cubic-bezier(.22,.8,.24,1),margin .6s;max-height:220px;overflow:visible}
+.off .pcard{opacity:0;transform:translateY(-8px) scale(.97);max-height:0;margin-top:0!important;padding-top:0;padding-bottom:0;border-width:0}
+.tabs .ptab{transition:opacity .35s,width .5s,padding .5s;overflow:hidden}
+.off .tabs .ptab{opacity:0;width:0;padding:0}
+/* big Pebble in the corner */
+.stat{position:absolute;box-sizing:border-box;border-radius:28px;background:#fff;box-shadow:0 20px 44px -24px rgba(19,49,93,.35),inset 0 0 0 1.5px rgba(19,49,93,.06);padding:22px 28px;display:flex;flex-direction:column;gap:6px;z-index:1}
+.stat b{font-size:64px;line-height:1;font-weight:600;letter-spacing:-.04em;color:#2070d9}
+.stat span{font-size:21px;line-height:1.3;font-weight:500;color:#13315d}
+.stat small{font-size:14px;color:#7d8798;margin-top:4px}
+#peb{position:absolute;left:60px;top:610px;width:440px;z-index:6;pointer-events:none;transform-origin:50% 100%;filter:drop-shadow(0 20px 26px rgba(19,49,93,.25))}
+#peb img{width:100%;display:block}
+.puff{position:absolute;z-index:7;width:0;height:0;pointer-events:none}
+.puff i{position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 16px rgba(201,180,238,.95)}
+.puff i.sp{background:#FFD34D;box-shadow:0 0 16px rgba(255,211,77,.9);width:18px;height:18px;left:-9px;top:-9px}
+.puff i.ring{left:-90px;top:-90px;width:180px;height:180px;background:none;border:5px solid #c9b4ee;box-shadow:none}
+#pbsw{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.wrap *,.wrap::before{transition:none!important}}
+</style></head><body><div id="stage">
+<section class="sec" id="sec">
+  <div class="wrap" id="wrap">
+    <div class="lft">
+      <p class="eb">AI helper · optional</p>
+      <h2 class="h">Pebble on or off. You&nbsp;stay in&nbsp;control.</h2>
+      <p class="sub">Pebble only helps when you want it. Turn it off and Shoal still works. You just set things up by hand.</p>
+      <div class="pr">
+        <div><em><svg viewBox="0 0 24 24" fill="none" stroke="#2070d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="16" cy="12" r="3"/></svg></em><p><b>One switch</b><span>Off means no suggestions, no Pebble card on Home, and no Pebble tab.</span></p></div>
+        <div><em><svg viewBox="0 0 24 24" fill="none" stroke="#2070d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></em><p><b>See what it can see</b><span>Everyone’s time and tasks. Never Dad’s care page, notes or medical records. No medical advice.</span></p></div>
+        <div><em><svg viewBox="0 0 24 24" fill="none" stroke="#2070d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-15-6.7L3 13"/></svg></em><p><b>Undo anything</b><span>Every change Pebble makes is listed in What Pebble did, with Undo.</span></p></div>
+      </div>
     </div>
-    <div style="position:absolute;left:180px;top:300px;width:330px;height:675px;filter:drop-shadow(0 30px 36px rgba(8,26,70,.22))"><img src="../hd/pebble.jpg" alt="Pebble, ready for a question" style="position:absolute;left:5.333%;top:2.5%;width:89.333%;height:95%;object-fit:cover;object-position:top;border-radius:12.6%/6.1%"><img src="../img/n/glacier.webp" alt="" style="position:absolute;left:0;top:0;width:100%;height:100%"></div>
-    <p style="position:absolute;left:180px;top:1001px;width:330px;margin:0;text-align:center;font-size:20px;font-weight:500;color:#5b6069">1  Just ask</p>
-    <div style="position:absolute;left:590px;top:250px;width:330px;height:675px;filter:drop-shadow(0 30px 36px rgba(8,26,70,.22))"><img src="../hd/pebble-plan-week.jpg" alt="Pebble suggests tasks for the week" style="position:absolute;left:5.333%;top:2.5%;width:89.333%;height:95%;object-fit:cover;object-position:top;border-radius:12.6%/6.1%"><img src="../img/n/glacier.webp" alt="" style="position:absolute;left:0;top:0;width:100%;height:100%"></div>
-    <p style="position:absolute;left:590px;top:951px;width:330px;margin:0;text-align:center;font-size:20px;font-weight:500;color:#5b6069">2  It suggests, you pick</p>
-    <div style="position:absolute;left:1000px;top:300px;width:330px;height:675px;filter:drop-shadow(0 30px 36px rgba(8,26,70,.22))"><img src="../hd/pebble-plan-added.jpg" alt="Pebble confirms what it added, with undo" style="position:absolute;left:5.333%;top:2.5%;width:89.333%;height:95%;object-fit:cover;object-position:top;border-radius:12.6%/6.1%"><img src="../img/n/glacier.webp" alt="" style="position:absolute;left:0;top:0;width:100%;height:100%"></div>
-    <p style="position:absolute;left:1000px;top:1001px;width:330px;margin:0;text-align:center;font-size:20px;font-weight:500;color:#5b6069">3  Added, with undo</p>
-    <div style="position:absolute;left:1410px;top:250px;width:330px;height:675px;filter:drop-shadow(0 30px 36px rgba(8,26,70,.22))"><img src="../hd/pebble-whats-urgent.jpg" alt="Pebble lists what comes first" style="position:absolute;left:5.333%;top:2.5%;width:89.333%;height:95%;object-fit:cover;object-position:top;border-radius:12.6%/6.1%"><img src="../img/n/glacier.webp" alt="" style="position:absolute;left:0;top:0;width:100%;height:100%"></div>
-    <p style="position:absolute;left:1410px;top:951px;width:330px;margin:0;text-align:center;font-size:20px;font-weight:500;color:#5b6069">4  What comes first</p>
-  </section>
-</div><script>(function(){var s=document.getElementById('stage');function fit(){s.style.zoom=document.documentElement.clientWidth/1920}fit();addEventListener('resize',fit)})();</script></body></html>
+
+    <div class="phone p1"><div class="scrw"><div class="scr sv">
+      <div class="sbar"><span>9:41</span><i></i></div>
+      <div class="nav"><svg viewBox="0 0 20 20" fill="none" stroke="#2070d9" stroke-width="2" stroke-linecap="round"><path d="M12.5 4 6.5 10l6 6"/></svg></div>
+      <p class="lt">Settings</p>
+      <div class="grp"><div class="li"><span class="av" style="width:36px;height:36px;background:rgba(32,112,217,.12);color:#2070d9;font-size:15px">Y</span><div class="t"><b style="font-weight:600">You</b><span>Signed in with your phone</span></div></div></div>
+      <p class="gh">Stones</p>
+      <div class="grp"><div class="li"><div class="t"><b>Stone colors</b><span>Yellow · Ice blue · White</span></div><svg class="chev" viewBox="0 0 8 14"><path d="M1.5 1.5 6.5 7l-5 5.5" fill="none" stroke="#c4c8ce" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="li"><div class="t"><b>Home kit</b><span>Jars, stones, glow and battery</span></div><svg class="chev" viewBox="0 0 8 14"><path d="M1.5 1.5 6.5 7l-5 5.5" fill="none" stroke="#c4c8ce" stroke-width="2" stroke-linecap="round"/></svg></div></div>
+      <p class="gh">Pebble</p>
+      <div class="grp pbgrp">
+        <div class="li" style="position:relative"><div class="t"><b>Pebble suggestions</b><span class="sw2"><span class="k1">On</span><span class="k2">Off · you set things up by hand</span></span></div><span class="tg pb" id="tg"><i></i></span><i class="tap" id="tap" style="left:330px;top:36px"></i></div>
+        <div class="li"><div class="t"><b>What Pebble can see</b><span>No medical advice</span></div><svg class="chev" viewBox="0 0 8 14"><path d="M1.5 1.5 6.5 7l-5 5.5" fill="none" stroke="#c4c8ce" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="li did"><div class="t"><b>What Pebble did</b><span>3 changes</span></div><svg class="chev" viewBox="0 0 8 14"><path d="M1.5 1.5 6.5 7l-5 5.5" fill="none" stroke="#c4c8ce" stroke-width="2" stroke-linecap="round"/></svg></div>
+      </div>
+      <p class="gh">Account</p>
+      <div class="grp"><div class="li"><div class="t"><b style="color:#ff3b30">Sign out</b></div></div></div>
+    </div></div><img class="bz" src="../img/n/glacier.webp" alt=""></div>
+    <p class="cap" style="left:940px">Settings</p>
+
+    <div class="phone p2"><div class="scrw"><div class="scr">
+      <div class="sbar"><span>9:41</span><i></i></div>
+      <div class="nav"><span style="font-family:'Fraunces',serif;font-size:24px;color:#0F4C93">shoal</span><svg viewBox="0 0 24 24" fill="none" stroke="#22262e" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div>
+      <div class="pd">
+        <p class="sec-h" style="margin-top:6px">Who’s carrying what</p>
+        <div class="glass" style="padding:16px 8px">
+          <div class="jars">
+            <div><div class="jar"><div class="gl"></div><div class="pile"><div class="r"><i class="st d"></i><i class="st i"></i><i class="st d"></i></div><div class="r o"><i class="st i"></i><i class="st p"></i><i class="st u"></i></div><div class="r"><i class="st p"></i></div></div></div><p class="jn">You</p><p class="jh">5 to do</p></div>
+            <div><div class="jar"><div class="gl"></div><div class="pile"><div class="r"><i class="st d"></i><i class="st p"></i></div></div></div><p class="jn">Mom</p><p class="jh">2 to do</p></div>
+            <div><div class="jar"><div class="gl"></div><div class="pile"><div class="r"><i class="st d"></i><i class="st u"></i><i class="st p"></i></div><div class="r o"><i class="st u"></i><i class="st p"></i><i class="st p"></i></div><div class="r"><i class="st p"></i><i class="st i"></i></div></div></div><p class="jn">Bill</p><p class="jh" style="color:#c98a1b">6 to do</p></div>
+            <div><div class="jar"><div class="gl"></div><div class="pile"><div class="r"><i class="st i"></i></div></div></div><p class="jn">Sam</p><p class="jh">1 to do</p></div>
+          </div>
+        </div>
+        <div class="pearl pcard" style="margin-top:14px;display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;gap:12px;align-items:flex-start"><img src="../a/pebble/think_01.webp" alt="" style="width:44px;height:44px;object-fit:contain">
+            <div><p class="eyb" style="color:#6a5a8c">Pebble noticed</p><p style="font-size:15px;font-weight:600;margin-top:3px">“Take out recycling” still needs someone.</p><p class="meta" style="margin-top:3px">Mom has 6 hours of room this week, and close by.</p></div></div>
+          <div style="display:flex;gap:8px;align-items:center"><span class="pchip"><svg class="spk" viewBox="0 0 16 16"><path d="M8 1.5 9.4 6.6 14.5 8 9.4 9.4 8 14.5 6.6 9.4 1.5 8 6.6 6.6Z" fill="#6a5a8c"/></svg>Find someone</span><span style="font-size:14px;font-weight:600;color:#2070d9;padding:0 10px">Take it</span></div>
+        </div>
+        <p class="sec-h">Today</p>
+        <div class="glass" style="padding:12px 16px;display:flex;align-items:center;gap:12px"><i class="st u" style="width:24px;height:18px"></i><div style="flex:1"><p style="font-size:15.5px;font-weight:600">Refill Dad’s prescription</p><p class="meta" style="font-size:13px">Due today · You</p></div></div>
+        <div class="glass" style="margin-top:10px;padding:12px 16px;display:flex;align-items:center;gap:12px"><i class="st o" style="width:24px;height:18px"></i><div style="flex:1"><p style="font-size:15.5px;font-weight:600">Take out recycling</p><p class="meta" style="font-size:13px">Thursday · No one yet</p></div></div>
+      </div>
+      <div class="tabs">
+        <div class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></svg>Home</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 3h7M7.5 6h9M7.5 6C6.3 7 5.5 8.3 5.5 10v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-9c0-1.7-.8-3-2-4"/><path d="M8.5 15.5h7"/></svg>Your jar</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3 2.8-5 5.5-5s4.9 2 5.5 5"/><circle cx="16.5" cy="9" r="2.6"/><path d="M15.8 14.3c2.5-.1 4.3 1.7 4.8 4.4"/></svg>Circle</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2C4.5 7.1 6.5 5 9 5c1.4 0 2.4.6 3 1.6C12.6 5.6 13.6 5 15 5c2.5 0 4.5 2.1 4.5 4.8C19.5 15.4 12 20 12 20z"/></svg>Thanks</div>
+        <div class="ptab"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.4c-4.2 0-7.3 6.4-7.3 10.4 0 3.1 3 5 7.3 5s7.3-1.9 7.3-5c0-4-3.1-10.4-7.3-10.4z"/><path d="M9.9 11.4v.5M14.1 11.4v.5M11 14.1c.6.5 1.4.5 2 0M4.8 13.2l-1.5 1.7M19.2 13.2l1.5 1.7M10.2 18.8v1.8M13.8 18.8v1.8"/></svg>Pebble</div>
+      </div>
+    </div></div><img class="bz" src="../img/n/glacier.webp" alt=""></div>
+    <p class="cap" style="left:1370px">Home</p>
+  </div>
+  <div class="stat" style="left:500px;top:812px;width:380px"><b>61%</b><span>of Americans want more control over how AI is used in their lives</span><small>Pew Research Center, 2025</small></div>
+  <div id="peb"><img src="../a/pebble/base_front.webp" alt=""></div>
+  <i id="pbsw" class="bh"></i>
+</section>
+</div><script>(function(){var s=document.getElementById('stage');function fit(){s.style.zoom=document.documentElement.clientWidth/1920}fit();addEventListener('resize',fit)})();
+(function(){
+  function fit(){document.querySelectorAll('.scrw').forEach(function(w){w.firstElementChild.style.setProperty('--k',w.offsetWidth/390)})}
+  fit();addEventListener('load',fit);addEventListener('resize',fit);
+  var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var sec=document.getElementById('sec'),wrap=document.getElementById('wrap'),peb=document.getElementById('peb'),tap=document.getElementById('tap'),mk=document.getElementById('pbsw');
+  var on=null,sway=null,anim=null;
+  function puff(){var r=peb.getBoundingClientRect(),z=parseFloat(document.getElementById('stage').style.zoom)||1,sr=sec.getBoundingClientRect();
+    var b=document.createElement('div');b.className='puff';b.style.left=((r.left+r.width/2-sr.left)/z)+'px';b.style.top=((r.top+r.height*.5-sr.top)/z)+'px';
+    for(var k=0;k<18;k++){var i=document.createElement('i'),a=k/18*Math.PI*2,d=(k%2?150:210);if(k%3===0)i.className='sp';b.appendChild(i);
+      i.animate([{transform:'translate(0,0) scale(.3)',opacity:1},{transform:'translate('+Math.cos(a)*d+'px,'+Math.sin(a)*d+'px) scale('+(k%2?1.6:1.1)+')',opacity:0}],{duration:900,delay:40+(k%3)*40,easing:'cubic-bezier(.15,.7,.3,1)',fill:'both'})}
+    var ring=document.createElement('i');ring.className='ring';b.appendChild(ring);ring.animate([{transform:'scale(.2)',opacity:.9},{transform:'scale(2.6)',opacity:0}],{duration:700,easing:'ease-out',fill:'both'})
+    sec.appendChild(b);setTimeout(function(){b.remove()},1000)}
+  // Pebble, facing forward in the lower-left corner: a big bouncy pop in, a big pop out
+  function peekIn(){if(anim)anim.cancel();if(sway)sway.cancel();peb.style.visibility='visible';
+    if(calm){peb.style.transform='translate(0,14%)';return}
+    anim=peb.animate([{transform:'translate(0,60%) scale(0)',opacity:0},{transform:'translate(0,10%) scale(1.28,.82)',opacity:1,offset:.35},{transform:'translate(0,2%) scale(.86,1.16)',offset:.55},
+      {transform:'translate(0,16%) scale(1.08,.94)',offset:.75},{transform:'translate(0,14%) scale(1)',opacity:1}],{duration:1100,easing:'cubic-bezier(.3,1.2,.5,1)',fill:'forwards'});
+    anim.onfinish=function(){if(on!==true)return;sway=peb.animate([{transform:'translate(0,14%) rotate(0deg)'},{transform:'translate(0,11%) rotate(-3deg)',offset:.25},{transform:'translate(0,14%) rotate(0deg)',offset:.5},{transform:'translate(0,11%) rotate(3deg)',offset:.75},{transform:'translate(0,14%) rotate(0deg)'}],{duration:3200,iterations:Infinity,easing:'ease-in-out'})}}
+  function popOut(){if(sway){sway.cancel();sway=null}if(anim)anim.cancel();
+    if(calm){peb.style.visibility='hidden';return}
+    setTimeout(puff,420);
+    anim=peb.animate([{transform:'translate(0,14%) scale(1)',opacity:1},{transform:'translate(0,18%) scale(1.18,.8)',offset:.25},{transform:'translate(0,4%) scale(1.32)',opacity:1,offset:.55},{transform:'translate(0,4%) scale(0) rotate(-40deg)',opacity:0}],{duration:760,easing:'cubic-bezier(.3,.6,.4,1)',fill:'forwards'})}
+  function set(v,first){if(v===on)return;on=v;wrap.classList.toggle('off',!on);
+    if(!first&&!calm){tap.animate([{opacity:0,transform:'scale(.4)'},{opacity:1,transform:'scale(.85)',offset:.25},{transform:'scale(.65)',offset:.45},{opacity:0,transform:'scale(1.6)'}],{duration:800,easing:'ease-out'})}
+    if(on)setTimeout(peekIn,first?700:250);else popOut()}
+  // the deck's next/back keys add and remove "bh" on the marker: hidden marker = on, shown = off
+  new MutationObserver(function(){set(mk.classList.contains('bh'))}).observe(mk,{attributes:true,attributeFilter:['class']});
+  document.getElementById('tg').parentElement.addEventListener('click',function(){set(!on)});
+  addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '||e.key==='ArrowRight')set(false);else if(e.key==='ArrowLeft')set(true)});
+  window.__enter=function(){if(on){peekIn()}};
+  set(true,true);
+})();
+</script></body></html>
