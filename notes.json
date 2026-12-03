@@ -4,7 +4,7 @@
   "who": "Michelle"
  },
  "F-f16": {
-  "text": "[Draft] At home, the kit sits somewhere the family walks past every day, like the living room. If Bill's jar has a lot of yellow, that's my cue to check in and see which of his tasks I can take. We only move a stone to another jar when a task changes hands for good, like if I take over something Bill struggles with every month. A one-time hand-off just happens in the app. And when all your stones are off, you have nothing left to do.",
+  "text": "The kit sits where the family looks every day, like the kitchen counter or the room of the person being cared for. You set it up the first time you assign tasks, and you only move a stone to another jar when someone takes over that task for good. You can come back every couple of weeks or once a month and readjust. A one-time hand-off just happens in the app, and the stone stays in its jar. But you still get that feeling of taking a stone off someone's plate, and watching their jar get dimmer and dimmer.",
   "who": "Sydney"
  },
  "Compare": {
@@ -12,7 +12,7 @@
   "who": "Michelle"
  },
  "F-f03": {
-  "text": "The kit shows the same thing as the app, on a shelf at home: a jar for each person, and a stone for each task. White is a new task nobody has taken yet, blue means someone has it, yellow means it's due soon, and when the light goes off, it's done.",
+  "text": "The physical kit shows the same thing as the app, and the two always stay in sync. The bases also charge the stones, and you can keep extra stones on the charging tray to swap in. White is a new task that isn't assigned yet. Blue is assigned and being worked on. Yellow is urgent, coming up on a deadline. And when a task is done or inactive, the stone turns off.",
   "who": "Sydney"
  },
  "F-f09": {
@@ -20,7 +20,7 @@
   "who": "Michelle"
  },
  "F-f02": {
-  "text": "Onboarding is five steps:\n\n1. Info on the person in care\n2. Adding the main caregiving circle\n3. Figuring out tasks - either manually written or AI suggested\n4. Syncing calendars\n5. Splitting up who does what based on schedules, either manually written or AI suggested",
+  "text": "To get started, you enter information about the person in care and add everyone in your main caregiving circle. Then you figure out the tasks, either writing them yourself or getting AI suggestions. You sync your calendars, like Google or Apple Calendar. And then you split up who does what based on everyone's schedules, again written yourself or suggested by AI.",
   "who": "Sydney"
  },
  "Problem": {
@@ -32,7 +32,7 @@
   "who": "Michelle"
  },
  "Insights": {
-  "text": "From those interviews, we found five insights.\n\nOne: people work around the system, not through it. Nothing out there fit what they needed, so almost everyone made their own tools to keep track of care, like binders, color-coded calendars, even an 18-tab spreadsheet. \n\nTwo: professionals care like family, but their roles and their companies' rules limit what they can do. Lark brings extra supplies out of his own bag, because patients can only order once a month. As he told us, \"The people who are making decisions are not the people doing the work.\" And Amanda stays with families through everything, but as a doula she isn't medical or legal, so there's only so much she can do.\n\nThree: guilt and grief start long before the death. Linda and Kyle both told us about the guilt they carried while caring and hating the experience. As Kyle put it, \"It never really goes away.\"\n\nFour: how the family shows up changes everything. How many people step in, and how they split the work, changes how hard it is. Bryan's big family split the roles and checked on each other, and Kyle, with far fewer people, carried most of it alone. Bryan said, \"I thought the best resource was family.\"\n\nAnd five: no one person holds the whole picture. No one person has all the information about the care. Linda's family dealt with doctors, a day center and community resources, but no one connected them. \n\nThe last two shaped Shoal the most. So Shoal is built for a whole family helping together, and it gives them one place where everyone can see which tasks are still open and who has them.",
+  "text": "From those interviews, we narrowed all our notes and quotes down to five main insights.\n\nOne: people work around the system. Nothing out there fit each person's kind of care, so a lot of people made their own tools to keep track, like binders, color-coded calendars, huge spreadsheets and group chats.\n\nTwo: professionals care like family, but the system limits them. Lark brings extra supplies out of his own bag, because patients can only order supplies once a month. And he told us the people making decisions at his hospice company aren't the people doing the work.\n\nThree: guilt and grief start long before the death. Linda and Kyle both told us about the guilt they carried while caring, and even feeling guilty for hating the experience. And after the death, as Kyle said, it never really goes away.\n\nFour: how the family shows up changes everything. How many people can step in, and how they split the work, changes how hard caregiving is. Bryan's big family split the roles and checked on each other. Kyle had very few people, and most of them lived far away, so it was much harder for him.\n\nAnd five: no one person holds the whole picture. Between doctors, nurses, caregivers and social workers, everyone has different pieces of information, and it's hard to connect them.\n\nThese last two shaped Shoal the most. We wanted to build on a family sharing the work, reach more people in the caregiving circle, and make sure everyone has the same information.",
   "who": "Sydney"
  },
  "F-f11": {
@@ -40,11 +40,11 @@
   "who": "Michelle"
  },
  "F-f06": {
-  "text": "Home shows a jar for each person, so you can see who has the most tasks. The hours under a jar turn amber when someone has more than anyone else. You can also see your own jar easily.",
+  "text": "On the home screen, you can always see who has what, with a jar for each person. It's the main view, and it matches the jars at home.",
   "who": "Sydney"
  },
  "P-Story": {
-  "text": "This is the storyboard we created to imagine the journey.\n\nBefore Shoal, one daughter handles every call, refill and note on her own. \n\nAfter getting Shoal the family sets up the kit together, one jar for each of them. \n\nIn the morning, a yellow stone in her jar means Dad's refill is due today. She can't leave the house, so she easily hands the task off in the app, and her brother says yes. ",
+  "text": "Here's the journey we imagined. Before Shoal, one person handles everything on paper, in different places, and is overwhelmed. With Shoal, the family sets up the jars together and assigns the tasks. Then each day they can see where every task stands and hand tasks off to help each other.",
   "who": "Sydney"
  },
  "Tested": {
@@ -52,7 +52,7 @@
   "who": "Michelle"
  },
  "C1-Meet": {
-  "text": "This is Shoal v1, before testing. Every task is a stone, and every person has a jar.\n\nIt works in three steps. One, glance at the shelf: a glowing stone means a task needs to be done, so anyone walking by can see who has the most to do. Two, open it in the app: each stone opens to its task, with the steps, notes and who's helping. And three, hand it off from anywhere: ask someone else to take it, just this once or for good. An AI helper to suggest tasks.",
+  "text": "In Shoal v1, we paired a 3D mock of the jars with an app. It worked in three steps: look at the jars to see who's doing what, open the app for the details of each task, and hand a task off from anywhere, even if you're not with the person in care.",
   "who": "Sydney"
  },
  "Matrix": {
@@ -60,7 +60,7 @@
   "who": "Michelle"
  },
  "Idea": {
-  "text": "Our first idea came from three sticky notes. A stone jar on the kitchen counter, where each task is a stone. Glowing rocks, where the color shows who has the task. And a base that lights up when someone has a lot of tasks. We also had the idea of rings at the bottom of the jar, to show the responsibilities people have outside of caregiving, like work, school, kids or travel.",
+  "text": "Our first idea came from three simple sticky notes. A stone jar, where each stone is a task, so you can easily see who's doing what. Stones that glow to show who's assigned or the status of each task. And a base that lights up and connects them electronically. We also had the idea of rings at the bottom of the jar to show the responsibilities people have outside of caregiving, like work, school or kids.",
   "who": "Sydney"
  },
  "Stats": {
@@ -68,7 +68,7 @@
   "who": "Michelle"
  },
  "F-f08": {
-  "text": "[Draft] Inside a task, you check off each step. When every step is done, the stone in your jar goes dark. Steps show the whole family how far along a task is, without anyone having to ask.",
+  "text": "Then you check it off. For tasks with several steps, you see a progress bar as you go. If someone covers a step for you, you see who did it. When everything's done, the stone turns off.",
   "who": "Sydney"
  },
  "Hook": {
@@ -80,11 +80,11 @@
   "who": "Michelle"
  },
  "Criteria2": {
-  "text": "We set five design criteria every idea had to meet, and ranked them. \n\n1. First, easy to see who's doing what.\n2. Easy to learn and use\n3. Takes weight off, meaning it actually lowers how much the main caregiver has to do\n4. Shares the work fairly\n5. Fits the family and their beliefs. ",
+  "text": "We set five design criteria that every idea had to meet. In order: easy to see who's doing what, easy to learn and use, taking weight off, sharing the work fairly, and fitting the family and their beliefs.",
   "who": "Sydney"
  },
  "F-f01": {
-  "text": "So here's the final product: a shared task app, and a home kit that works alongside it.\n\nShoal handles the practical side of end-of-life care: keeping track of the tasks and who's doing them, so one person doesn't have to hold it all in their head. We don't try to treat grief. Instead, the design is calm, you can hand off a task in a couple of taps, and families can thank each other.",
+  "text": "So finally, here's our final product: a shared task app, and a home kit that works alongside it. We kept the design as calm as possible, so you feel in control of what you need to do instead of overwhelmed, and so you don't feel like a burden or feel guilty for handing off tasks.",
   "who": "Sydney"
  },
  "Next": {
@@ -92,11 +92,11 @@
   "who": "Michelle"
  },
  "People": {
-  "text": "We interviewed five people: three family caregivers, Bryan, Kyle and Linda, and two end-of-life professionals, Lark, a hospice night nurse, and Amanda, an end-of-life doula.\n\nBryan cared for his dad with his siblings. It all happened in about three and a half months, so he never had time to process.\n\nKyle coordinated his mom's cancer care for years. He did all the research himself, even finding a clinical trial her oncologist didn't know about.\n\nLinda cared for her grandmother in shifts with her dad and aunt. She held it together while they argued on major decisions.\n\nLark visits families at night when something goes wrong, and spends a lot of that time teaching them what to expect, with little support or resources.\n\nAnd Amanda had no tool that fit her work as a doula, so she built her own to keep each client's plans in one place.",
+  "text": "We interviewed five people. Three were family caregivers, Bryan, Kyle and Linda, and two were end-of-life professionals: Lark, a hospice night nurse, and Amanda, an end-of-life doula.\n\nBryan cared for his dad with his siblings, but from diagnosis to passing it was only about three and a half months, so he never had time to process.\n\nKyle coordinated his mom's cancer care for many years. He did a lot of the research himself, even finding a clinical trial her oncologist didn't know about, and he felt the weight of doing all that work on his own.\n\nLinda cared for her grandmother in shifts with her dad and her aunt. She had to hold it all together while caring for her own kids, and while her dad and aunt disagreed on major decisions.\n\nLark visits families at night, for scheduled visits or when something goes wrong. He spends a lot of that time teaching families what to expect, with little support or resources.\n\nAnd Amanda didn't have a tool that fit her work as a death doula, so she built her own systems to keep all of her clients' plans in one place.",
   "who": "Sydney"
  },
  "F-f05": {
-  "text": "If the family has a kit, they pair it from the phone in five steps: say yes to the kit, plug in the bases, fill each jar, let the stones pair over Bluetooth, and then learn what the glow means.\n\nFamilies without a kit skip all of this, because the app works on its own.",
+  "text": "If you have the home kit, you pair it from your phone. The app still works without it. You plug in the bases, and the app tells you how many stones to put in each jar, based on the tasks you set up. A big task gets a big stone. Once the stones are in place, the app finds them over Bluetooth.",
   "who": "Sydney"
  },
  "F-f10": {
@@ -120,7 +120,7 @@
   "who": "Michelle"
  },
  "F-f07": {
-  "text": "Adding a task turns it into a stone. \n\nA bigger job makes a bigger stone, so the family can see how much work each person really has, not just how many tasks.",
+  "text": "Whenever you add a task, it becomes a stone, either an inactive one already in your jar or a new one from the charging base. A bigger task gets a bigger stone.",
   "who": "Sydney"
  }
 }
