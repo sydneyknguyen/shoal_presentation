@@ -20,7 +20,7 @@
   "who": "Michelle"
  },
  "F-f02": {
-  "text": "To get started, you enter information about the person in care and add everyone in your main caregiving circle. Then you figure out the tasks, either writing them yourself or getting AI suggestions. You sync your calendars, like Google or Apple Calendar. And then you split up who does what based on everyone's schedules, again written yourself or suggested by AI.",
+  "text": "To get started, you add the person in care, your caregiving circle, your tasks and your calendars, and then split up who does what. AI can suggest the tasks and the split, or you can do it yourself.",
   "who": "Sydney"
  },
  "Problem": {
@@ -40,11 +40,11 @@
   "who": "Michelle"
  },
  "F-f06": {
-  "text": "On the home screen, you can always see who has what, with a jar for each person. It's the main view, and it matches the jars at home.",
+  "text": "Home always shows a jar for each person, the same as the jars at home.",
   "who": "Sydney"
  },
  "P-Story": {
-  "text": "Here's the journey we imagined. Before Shoal, one person handles everything on paper, in different places, and is overwhelmed. With Shoal, the family sets up the jars together and assigns the tasks. Then each day they can see where every task stands and hand tasks off to help each other.",
+  "text": "This storyboard shows the journey we imagined: one person doing everything alone, then the family setting up Shoal together and sharing the tasks.",
   "who": "Sydney"
  },
  "Tested": {
@@ -68,7 +68,7 @@
   "who": "Michelle"
  },
  "F-f08": {
-  "text": "Then you check it off. For tasks with several steps, you see a progress bar as you go. If someone covers a step for you, you see who did it. When everything's done, the stone turns off.",
+  "text": "Then you check off each step and see who helped. When it's all done, the stone turns off.",
   "who": "Sydney"
  },
  "Hook": {
@@ -80,7 +80,7 @@
   "who": "Michelle"
  },
  "Criteria2": {
-  "text": "We set five design criteria that every idea had to meet. In order: easy to see who's doing what, easy to learn and use, taking weight off, sharing the work fairly, and fitting the family and their beliefs.",
+  "text": "We set five design criteria: easy to see who's doing what, easy to learn and use, taking weight off, sharing the work fairly, and fitting the family and their beliefs.",
   "who": "Sydney"
  },
  "F-f01": {
@@ -120,7 +120,7 @@
   "who": "Michelle"
  },
  "F-f07": {
-  "text": "Whenever you add a task, it becomes a stone, either an inactive one already in your jar or a new one from the charging base. A bigger task gets a bigger stone.",
+  "text": "When you add a task, it becomes a stone, and a bigger task gets a bigger stone.",
   "who": "Sydney"
  }
 }
